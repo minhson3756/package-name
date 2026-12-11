@@ -3,7 +3,6 @@
   "showPercentage": 5,
   "packageNames": [
     "app.pdfconverter.android",
-    "com.xnetheron.qrscanner",
-    "com.dailymood.tracker.diary"
+    "com.xnetheron.qrscanner"
   ]
 }
