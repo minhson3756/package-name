@@ -12,13 +12,13 @@ import { readFileSync, writeFileSync } from "node:fs";
 // ==== Sửa 2 giá trị ở đây ====
 const VALUE_1 = {
      "cacheTtlMinutes": 60,
-      "showPercentage": 5,
+      "showPercentage": 7,
   packageNames: ["app.pdfconverter.android", "com.xnetheron.qrscanner"],
 };
 
 const VALUE_2 = {
      "cacheTtlMinutes": 60,
-      "showPercentage": 5,
+      "showPercentage": 7,
   packageNames: [
     "app.pdfconverter.android",
     "com.xnetheron.qrscanner",
