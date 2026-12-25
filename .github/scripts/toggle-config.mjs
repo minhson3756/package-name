@@ -22,7 +22,7 @@ const VALUE_2 = {
   packageNames: [
     "app.pdfconverter.android",
     "com.xnetheron.qrscanner",
-    "com.dailymood.tracker.diary",
+    "com.picbloom.ai.photo",
   ],
 };
 
