@@ -13,7 +13,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 const VALUE_1 = {
      "cacheTtlMinutes": 60,
       "showPercentage": 8,
-  packageNames: ["app.pdfconverter.android", "com.xnetheron.qrscanner"],
+  packageNames: ["app.pdfconverter.android"],
 };
 
 const VALUE_2 = {
