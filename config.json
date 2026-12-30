@@ -1,9 +1,7 @@
 {
   "cacheTtlMinutes": 60,
-  "showPercentage": 5,
+  "showPercentage": 10,
   "packageNames": [
-    "app.pdfconverter.android",
-    "com.xnetheron.qrscanner",
-    "com.picbloom.ai.photo"
+    "app.pdfconverter.android"
   ]
 }
