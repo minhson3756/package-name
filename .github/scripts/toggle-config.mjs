@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 // ==== Sửa 2 giá trị ở đây ====
 const VALUE_1 = {
      "cacheTtlMinutes": 60,
-      "showPercentage": 8,
+      "showPercentage": 10,
   packageNames: ["app.pdfconverter.android"],
 };
 
